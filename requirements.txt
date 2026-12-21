@@ -1,0 +1,8 @@
+flask
+psutil
+pyautogui
+pycaw
+comtypes
+pystray
+pillow
+winsdk

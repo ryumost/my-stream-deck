@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.spec
+MyDeck_배포용/
+.env
